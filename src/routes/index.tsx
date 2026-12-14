@@ -24,7 +24,7 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
-const OFFER_URL = "https://linkthem.net/?offer_id=1913&aff_id=148566";
+const OFFER_URL = "https://giftclick.org/?offer_id=1921&aff_id=148566";
 
 const steps = [
   "Click the button below",
